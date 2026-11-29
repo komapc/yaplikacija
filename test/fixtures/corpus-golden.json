@@ -1,0 +1,114 @@
+{
+  "corpus/my/commons.ogg": {
+    "found": true,
+    "f1": 309,
+    "f2": 1538,
+    "frames": 18,
+    "score": 86
+  },
+  "corpus/ty/commons.ogg": {
+    "found": true,
+    "f1": 255,
+    "f2": 2021,
+    "frames": 9,
+    "score": 0
+  },
+  "corpus/vy/commons.ogg": {
+    "found": true,
+    "f1": 312,
+    "f2": 1650,
+    "frames": 10,
+    "score": 97
+  },
+  "corpus/syn/commons.ogg": {
+    "found": true,
+    "f1": 301,
+    "f2": 1602,
+    "frames": 9,
+    "score": 99
+  },
+  "corpus/syr/commons.ogg": {
+    "found": true,
+    "f1": 311,
+    "f2": 1684,
+    "frames": 5,
+    "score": 99
+  },
+  "corpus/dym/commons.ogg": {
+    "found": true,
+    "f1": 224,
+    "f2": 2037,
+    "frames": 9,
+    "score": 0
+  },
+  "corpus/byk/commons.ogg": {
+    "found": true,
+    "f1": 322,
+    "f2": 1404,
+    "frames": 5,
+    "score": 97
+  },
+  "corpus/ryba/commons.ogg": {
+    "found": true,
+    "f1": 296,
+    "f2": 2027,
+    "frames": 8,
+    "score": 0
+  },
+  "corpus/mysh/commons.ogg": {
+    "found": true,
+    "f1": 286,
+    "f2": 1122,
+    "frames": 6,
+    "score": 20
+  },
+  "corpus/mylo/commons.ogg": {
+    "found": true,
+    "f1": 352,
+    "f2": 1704,
+    "frames": 13,
+    "score": 97
+  },
+  "corpus/mytsya/commons.ogg": {
+    "found": true,
+    "f1": 251,
+    "f2": 1026,
+    "frames": 8,
+    "score": 0
+  },
+  "corpus/yazyk/commons.ogg": {
+    "found": true,
+    "f1": 347,
+    "f2": 2137,
+    "frames": 5,
+    "score": 0
+  },
+  "corpus/syn/lingualibre-1.wav": {
+    "found": true,
+    "f1": 478,
+    "f2": 2198,
+    "frames": 6,
+    "score": 0
+  },
+  "corpus/syr/lingualibre-1.wav": {
+    "found": true,
+    "f1": 481,
+    "f2": 2061,
+    "frames": 7,
+    "score": 0
+  },
+  "corpus/dym/lingualibre-1.wav": {
+    "found": true,
+    "f1": 457,
+    "f2": 2532,
+    "frames": 5,
+    "score": 0
+  },
+  "corpus/byk/lingualibre-1.wav": {
+    "found": true,
+    "f1": 480,
+    "f2": 1690,
+    "frames": 5,
+    "score": 0
+  }
+}

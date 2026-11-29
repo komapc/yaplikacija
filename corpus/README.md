@@ -17,3 +17,10 @@ in-app reference audio.
 
 Raw sources are kept here unmodified; the calibration step resamples to 16 kHz mono
 and the app's playback copies live in `public/audio/exercises/`.
+
+## Regression test
+`test/corpus.test.ts` runs every recording here through the app's word pipeline
+and compares F1/F2, nucleus and score with `test/fixtures/corpus-golden.json`.
+It also checks that this folder, `MANIFEST.json`, `ATTRIBUTION.md` and
+`public/audio/exercises/` agree. After an intended DSP or scoring change:
+`UPDATE_CORPUS_GOLDEN=1 npx vitest run test/corpus.test.ts`, then review the diff.
