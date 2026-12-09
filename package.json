@@ -22,10 +22,11 @@
   "devDependencies": {
     "@capacitor/assets": "^4.0.0",
     "@capacitor/cli": "^8.6.3",
+    "@types/node": "^24.19.4",
     "audio-decode": "^3.10.2",
     "jsdom": "^31.0.1",
     "tsx": "^4.22.4",
-    "typescript": "^5.5.0",
+    "typescript": "^7.0.2",
     "vite": "^8.4.0",
     "vitest": "^5.1.2"
   },
