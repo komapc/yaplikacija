@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@capacitor/assets": "^4.0.0",
-    "@capacitor/cli": "^8.6.3",
+    "@capacitor/cli": "^9.2.1",
     "@types/node": "^24.19.4",
     "audio-decode": "^3.10.2",
     "jsdom": "^31.0.1",
